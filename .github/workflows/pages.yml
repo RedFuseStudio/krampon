@@ -1,0 +1,30 @@
+name: Yayinla
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -e
+          cat site.zip.part* > /tmp/site.zip
+          mkdir site && unzip -q /tmp/site.zip -d site
+          test -f site/index.html && test -f site/index.wasm && test -f site/index.pck
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: d
+        uses: actions/deploy-pages@v4
