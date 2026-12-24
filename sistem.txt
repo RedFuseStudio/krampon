@@ -1,0 +1,40 @@
+2026-12-24 16:14:13.735 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging] Memory usage info dump at MainFrameLoadCompleted:
+2026-12-24 16:14:13.736 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging]   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-24 16:14:17.624 E  com.apple.WebKit.WebContent[3282:3a8b] [com.apple.WebKit:IPC] XPCServiceEventHandler: Received unexpected XPC event type: error
+2026-12-24 16:14:17.624 F  com.apple.WebKit.WebContent[3282:3a8b] [com.apple.WebKit:IPC] Exiting: Received XPC event type: XPC_ERROR_CONNECTION_INVALID
+    "Memory Usage Stats" =     {
+        "javascript_gc_heap_extra_memory_size_mb" = 0;
+2026-12-24 16:14:29.761 E  com.apple.WebKit.GPU[3221:38f7] [com.apple.coreaudio:as_client]     SessionAPIUtilities.h:176   AudioSessionGetProperty (kMXSessionProperty_HasEchoCancelledInput) failed with error: -50 (sessionID: 0x0)
+2026-12-24 16:14:29.871 E  com.apple.WebKit.GPU[3221:38f7] [com.apple.WebKit:WebRTC] Failed to set attribution bundleID with error: The operation couldn’t be completed. (OSStatus error -50.).
+2026-12-24 16:14:29.924 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:Media] MediaSessionManageriOS::resetRestrictions(0) restricting video in background tabs because system memory = 939524096
+2026-12-24 16:14:35.245 E  com.apple.WebKit.GPU[3221:39cb] (MTLSimDriver) Connection to SimMetalHost (version=L9/R9, profile=6) XPC service (PID=1616) was lost: XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-24 16:14:50.969 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging] Memory usage info dump at MainFrameLoadStarted:
+2026-12-24 16:14:50.970 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging]   javascript_gc_heap_extra_memory_size_mb: 383
+2026-12-24 16:14:51.062 E  com.apple.WebKit.GPU[4541:474e] [com.apple.coreaudio:as_client]     SessionAPIUtilities.h:176   AudioSessionGetProperty (kMXSessionProperty_HasEchoCancelledInput) failed with error: -50 (sessionID: 0x0)
+2026-12-24 16:14:51.127 E  com.apple.WebKit.GPU[4541:474e] [com.apple.WebKit:WebRTC] Failed to set attribution bundleID with error: The operation couldn’t be completed. (OSStatus error -50.).
+2026-12-24 16:14:51.155 Df com.apple.WebKit.GPU[4541:474e] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-12-24 16:14:51.155 Df com.apple.WebKit.GPU[4541:474e] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-12-24 16:14:51.155 Df com.apple.WebKit.GPU[4541:474e] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-12-24 16:14:51.155 E  com.apple.WebKit.GPU[4541:474e] [com.apple.coreaudio:as_client]     SessionAPIUtilities.h:176   AudioSessionGetProperty (kMXSessionProperty_HasEchoCancelledInput) failed with error: -50 (sessionID: 0x0)
+2026-12-24 16:14:51.156 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:Network] 0x16122eb00 - [pageID=14, frameID=18] CachedResource::load: Failed security check -- state is provisional
+2026-12-24 16:14:52.168 E  com.apple.WebKit.WebContent[4545:47d5] [com.apple.WebKit:IPC] XPCServiceEventHandler: Received unexpected XPC event type: error
+2026-12-24 16:14:52.168 F  com.apple.WebKit.WebContent[4545:47d5] [com.apple.WebKit:IPC] Exiting: Received XPC event type: XPC_ERROR_CONNECTION_INVALID
+2026-12-24 16:14:52.307 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging] Memory usage info dump at MainFrameLoadCompleted:
+2026-12-24 16:14:52.308 Df com.apple.WebKit.WebContent[3196:3819] [com.apple.WebKit:PerformanceLogging]   javascript_gc_heap_extra_memory_size_mb: 274
+    "Memory Usage Stats" =     {
+        "javascript_gc_heap_extra_memory_size_mb" = 0;
+2026-12-24 16:14:53.655 Df com.apple.WebKit.WebContent[4545:47c1] [com.apple.WebKit:PerformanceLogging] Memory usage info dump at MainFrameLoadCompleted:
+2026-12-24 16:14:53.656 Df com.apple.WebKit.WebContent[4545:47c1] [com.apple.WebKit:PerformanceLogging]   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-24 16:14:53.741 E  com.apple.WebKit.WebContent[4545:47c1] [com.apple.WebKit:ProcessSuspension] 0x12e000100 - [sessionID=9223372036854775810] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 16:14:54.289 E  com.apple.WebKit.WebContent[4549:4878] [com.apple.WebKit:IPC] XPCServiceEventHandler: Received unexpected XPC event type: error
+2026-12-24 16:14:54.537 F  com.apple.WebKit.WebContent[4549:4878] [com.apple.WebKit:IPC] Exiting: Received XPC event type: XPC_ERROR_CONNECTION_INVALID
+    "Memory Usage Stats" =     {
+        "javascript_gc_heap_extra_memory_size_mb" = 0;
+2026-12-24 16:14:54.753 Df com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:PerformanceLogging] Memory usage info dump at MainFrameLoadCompleted:
+2026-12-24 16:14:54.754 Df com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:PerformanceLogging]   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-24 16:14:54.823 E  com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:ProcessSuspension] 0x12f000100 - [sessionID=9223372036854775811] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 16:14:54.827 Df com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:ProcessSuspension] 0x12f000100 - [sessionID=9223372036854775811] WebProcess::releaseMemory: BEGIN
+2026-12-24 16:14:54.829 Df com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:MemoryPressure] Memory pressure relief: Total: res = 12500992/11550720/-950272, res+swap = 14982400/13933824/-1048576
+2026-12-24 16:14:54.830 Df com.apple.WebKit.WebContent[4549:4873] [com.apple.WebKit:ProcessSuspension] 0x12f000100 - [sessionID=9223372036854775811] WebProcess::releaseMemory: END
+2026-12-24 16:15:02.864 E  com.apple.WebKit.GPU[4541:47c2] (MTLSimDriver) Connection to SimMetalHost (version=L9/R9, profile=6) XPC service (PID=3627) was lost: XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-24 16:15:17.977 Df com.apple.WebKit.WebContent[3196:381f] [com.apple.WebKit:RemoteLayerBuffers] RemoteImageBufferSetProxyFlusher::flushAndCollectHandlers - failed

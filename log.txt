@@ -1,0 +1,155 @@
+    iPhone 16 Pro (30C6870E-AA68-44A7-B12E-03E531DF4DD1) (Shutdown) 
+openurl 1: 0
+3.9 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1
+6.9 durum kare=112 canvas=300x150 css=x yukleme=2097152/42829115 ic=402x678 dpr=2.1238938053097347
+10.5 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+21.2 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+22.8 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+openurl 2: 0
+41.7 log: 2: 
+41.6 log: 1: #version 300 es
+41.7 log: 3: 
+41.7 log: 4: #define MAX_SAMPLE_COUNT 128
+41.7 log: 5: 
+41.7 log: 6: 
+41.7 log: 7: #define samplerExternalOES sampler2D
+41.7 log: 8: #ifdef USE_MULTIVIEW
+41.7 log: 9: #if defined(GL_OVR_multiview2)
+41.7 log: 10: #extension GL_OVR_multiview2 : require
+41.7 log: 11: #elif defined(GL_OVR_multiview)
+41.7 log: 12: #extension GL_OVR_multiview : require
+41.7 log: 13: #endif
+41.7 log: 14: layout(num_views=2) in;
+41.7 log: 15: #define ViewIndex gl_ViewID_OVR
+41.7 log: 16: #define MAX_VIEWS 2
+41.7 log: 17: #else
+41.7 log: 18: #define ViewIndex uint(0)
+41.7 log: 19: #define MAX_VIEWS 1
+41.7 log: 20: #endif
+41.7 log: 21: precision highp float;
+41.7 log: 22: precision highp int;
+41.7 log: 24: precision highp samplerCube;
+41.7 log: 23: precision highp sampler2D;
+41.7 log: 25: precision highp sampler2DArray;
+41.7 log: 26: precision highp sampler3D;
+41.7 log: 27: 
+41.7 log: 28: layout(location = 0) in highp vec2 vertex_attrib;
+41.7 log: 29: /* clang-format on */
+41.7 log: 30: 
+41.7 log: 31: out highp vec2 uv_interp;
+41.7 log: 32: 
+41.7 log: 33: void main() {
+41.7 log: 34: 	uv_interp = vertex_attrib;
+41.7 log: 35: 	gl_Position = vec4(uv_interp, 0.0, 1.0);
+41.7 log: 36: }
+41.7 log: 37: 
+41.7 log: 38: /* clang-format off */
+41.7 log: 40: 
+41.7 log: 39: 
+41.7 error: (unknown error)
+41.7 error:    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+41.7 error: ERROR: CubemapFilterShaderGLES3: Vertex shader compilation failed:
+41.7 error: ERROR: Method/function failed.
+41.7 error:    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:356)
+41.7 error: TypeError: null is not an object (evaluating 'program.name=id') _emscripten_glCreateProgram@http://localhost:8080/index.js:1:101186
+<?>.wasm-function[1169]@[wasm code]
+<?>.wasm-function[1189]@[wasm code]
+<?>.wasm-function[8249]@[wasm code]
+<?>.wasm-function[67272]@[wasm code]
+<?>.wasm-function[18637]@[wasm code]
+<?>.wasm-function[43499]@[wasm code]
+<?>.wasm-function[9318]@[wasm code]
+<?>.wasm-function[19197]@[wasm code]
+<?>.wasm-function[18720]@[wasm code]
+<?>.wasm-function[44334]@[wasm code]
+<?>.wasm-function[18794]@[wasm code]
+<?>.wasm-function[21621]@[wasm code]
+<?>.wasm-function[21580]@[wasm code]
+<?>.wasm-function[49328]@[wasm code]
+callMain@http://localhost:8080/index.js:1:249820
+@http://localhost:8080/index.js:798:27
+Promise@[native code]
+@http://localhost:8080/index.js:793:24
+0.5 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1
+4.1 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+5.2 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+6.7 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+11.7 log: 1: #version 300 es
+11.7 log: 2: 
+11.8 log: 3: 
+11.8 log: 4: #define MAX_SAMPLE_COUNT 128
+11.8 log: 5: 
+11.8 log: 6: 
+11.8 log: 7: #define samplerExternalOES sampler2D
+11.8 log: 8: #ifdef USE_MULTIVIEW
+11.8 log: 9: #if defined(GL_OVR_multiview2)
+11.8 log: 10: #extension GL_OVR_multiview2 : require
+11.8 log: 11: #elif defined(GL_OVR_multiview)
+11.8 log: 12: #extension GL_OVR_multiview : require
+11.8 log: 13: #endif
+11.8 log: 14: layout(num_views=2) in;
+11.8 log: 15: #define ViewIndex gl_ViewID_OVR
+11.8 log: 16: #define MAX_VIEWS 2
+11.8 log: 17: #else
+11.8 log: 18: #define ViewIndex uint(0)
+11.8 log: 19: #define MAX_VIEWS 1
+11.8 log: 20: #endif
+11.8 log: 21: precision highp float;
+11.8 log: 22: precision highp int;
+11.8 log: 23: precision highp sampler2D;
+11.8 log: 24: precision highp samplerCube;
+11.8 log: 25: precision highp sampler2DArray;
+11.8 log: 26: precision highp sampler3D;
+11.8 log: 27: 
+11.8 log: 28: layout(location = 0) in highp vec2 vertex_attrib;
+11.8 log: 29: /* clang-format on */
+11.8 log: 30: 
+11.8 log: 31: out highp vec2 uv_interp;
+11.8 log: 32: 
+11.8 log: 33: void main() {
+11.8 log: 34: 	uv_interp = vertex_attrib;
+11.8 log: 36: }
+11.8 log: 35: 	gl_Position = vec4(uv_interp, 0.0, 1.0);
+11.8 log: 37: 
+11.8 log: 38: /* clang-format off */
+11.8 log: 39: 
+11.8 log: 40: 
+11.8 error: ERROR: CubemapFilterShaderGLES3: Vertex shader compilation failed:
+11.8 error: (unknown error)
+11.8 error:    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11.8 error: ERROR: Method/function failed.
+11.8 error:    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:356)
+11.8 error: TypeError: null is not an object (evaluating 'program.name=id') _emscripten_glCreateProgram@http://localhost:8080/index.js:1:101186
+<?>.wasm-function[1169]@[wasm code]
+<?>.wasm-function[1189]@[wasm code]
+<?>.wasm-function[8249]@[wasm code]
+<?>.wasm-function[67272]@[wasm code]
+<?>.wasm-function[18637]@[wasm code]
+<?>.wasm-function[43499]@[wasm code]
+<?>.wasm-function[9318]@[wasm code]
+<?>.wasm-function[19197]@[wasm code]
+<?>.wasm-function[18720]@[wasm code]
+<?>.wasm-function[44334]@[wasm code]
+<?>.wasm-function[18794]@[wasm code]
+<?>.wasm-function[21621]@[wasm code]
+<?>.wasm-function[21580]@[wasm code]
+<?>.wasm-function[49328]@[wasm code]
+callMain@http://localhost:8080/index.js:1:249820
+@http://localhost:8080/index.js:798:27
+Promise@[native code]
+@http://localhost:8080/index.js:793:24
+11.8 HATA TypeError: null is not an object (evaluating 'program.name=id') http://localhost:8080/index.js:1 _emscripten_glCreateProgram@http://localhost:8080/index.js:1:101186
+<?>.wasm-function[1169]@[wasm code]
+<?>.wasm-function[8249]@[wasm code]
+<?>.wasm-function[67272]@[wasm code]
+<?>.wasm-function[18637]@[wasm code]
+<?>.wasm-function[43499]@[wasm code]
+<?>.wasm-function[9318]@[wasm code]
+<?>.wasm-function[19197]@[wasm code]
+<?>.wasm-function[18720]@[wasm code]
+<?>.wasm-function[44334]@[wasm code]
+<?>.wasm-function[18794]@[wasm code]
+<?>.wasm-function[21621]@[wasm code]
+callUserCallback@http://localhost:8080/index.js:1:69426
+runIter@http://localhost:8080/index.js:1:75254
+MainLoop_runner@http://localhost:8080/index.js:1:73866
