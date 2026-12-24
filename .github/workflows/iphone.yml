@@ -20,42 +20,59 @@ jobs:
           set +e
           cat site.zip.part* > /tmp/site.zip
           mkdir -p /tmp/site /tmp/out && unzip -q /tmp/site.zip -d /tmp/site
+          cp bos.pck /tmp/site/
           cat > /tmp/sunucu.py <<'PY'
-          import http.server,sys
-          JS=b"""<script>(function(){function g(t){try{var x=new XMLHttpRequest();x.open('POST','/log');x.send((performance.now()/1000).toFixed(1)+' '+t)}catch(e){}}
-          ['log','warn','error'].forEach(function(k){var o=console[k];console[k]=function(){g(k+': '+[].map.call(arguments,function(a){return a&&a.stack?a+' '+a.stack:String(a)}).join(' '));o.apply(console,arguments)}});
-          addEventListener('error',function(e){g('HATA '+e.message+' '+e.filename+':'+e.lineno+' '+(e.error&&e.error.stack))});
+          import http.server,re,urllib.parse
+          JS=r"""<script>(function(){var V='@V';function g(t){try{var x=new XMLHttpRequest();x.open('POST','/log');x.send(V+' '+(performance.now()/1000).toFixed(1)+' '+t)}catch(e){}}
+          window.alert=function(m){g('ALERT '+m)};var say=0;
+          ['log','warn','error'].forEach(function(k){var o=console[k];console[k]=function(){if(say++<60||/PERF|kare/.test(arguments[0]))g(k+': '+[].map.call(arguments,function(a){return a&&a.stack?a+' '+a.stack:String(a)}).join(' ').slice(0,500))}});
+          addEventListener('error',function(e){g('HATA '+e.message)});
           addEventListener('unhandledrejection',function(e){g('RED '+(e.reason&&e.reason.stack||e.reason))});
+          addEventListener('webglcontextlost',function(){g('KAYIP son: '+son.join(' | '))},true);
+          var son=[],top=0,bitti=false,P=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+          if(P)Object.getOwnPropertyNames(P).forEach(function(k){var d=Object.getOwnPropertyDescriptor(P,k);if(typeof d.value!='function'||k=='isContextLost'||k=='getError')return;var f=d.value;P[k]=function(){top++;
+          var s=k+'('+[].map.call(arguments,function(a){return typeof a=='string'?JSON.stringify(a.slice(0,k=='shaderSource'?0:40))+a.length:typeof a=='number'||a==null||a===true||a===false?String(a):a.constructor&&a.constructor.name+(a.length||a.byteLength||'')}).join(',')+')';
+          son.push(s);if(son.length>14)son.shift();var r=f.apply(this,arguments);
+          if(V=='iz'&&!bitti&&/^(tex|compressed|draw|link|compile|renderbuffer|blit|clear|generate|readPixels|framebuffer|bufferData|getProgramParameter)/.test(k)){var h=this.getError();if(h&&h!=37442)g('GLHATA '+h+' #'+top+' '+s);if(this.isContextLost()){bitti=true;g('COKUS #'+top+' '+son.join(' | '))}}
+          return r}});
           g('acildi '+navigator.userAgent);var n=0;(function f(){n++;requestAnimationFrame(f)})();
-          setInterval(function(){var c=document.getElementById('canvas'),s=document.getElementById('status'),p=document.getElementById('status-progress'),v=document.getElementById('cevir');if(v)v.remove();
-          g('durum kare='+n+' canvas='+c.width+'x'+c.height+' css='+c.style.width+'x'+c.style.height+' yukleme='+(s?p.value+'/'+p.max:'bitti')+' ic='+innerWidth+'x'+innerHeight+' dpr='+devicePixelRatio);n=0},3000)})()</script>"""
+          setInterval(function(){var c=document.getElementById('canvas'),v=document.getElementById('cevir'),b=document.getElementById('bilgi');if(v)v.remove();
+          g('durum kare='+n+' canvas='+c.width+'x'+c.height+' yukleme='+!!document.getElementById('status')+' bilgi='+(b?b.textContent.slice(0,60):'-')+' gl='+top+' ic='+innerWidth+'x'+innerHeight);n=0},5000)})()</script>"""
           class H(http.server.SimpleHTTPRequestHandler):
               def __init__(s,*a): super().__init__(*a,directory='/tmp/site')
               def log_message(s,*a): pass
               def do_POST(s):
                   b=s.rfile.read(int(s.headers['Content-Length'])); open('/tmp/out/log.txt','ab').write(b[:3000]+b'\n'); s.send_response(204); s.end_headers()
               def do_GET(s):
-                  if s.path.split('?')[0]=='/':
-                      b=open('/tmp/site/index.html','rb').read().replace(b'<head>',b'<head>'+JS,1)
+                  u=urllib.parse.urlparse(s.path)
+                  if u.path=='/':
+                      v=urllib.parse.parse_qs(u.query).get('v',['oyun'])[0]
+                      t=open('/tmp/site/index.html',encoding='utf-8').read()
+                      if v in('bos','sade'): t=re.sub(r'<script>\(function\(\)\{var r=window.*?</script>','',t,flags=re.S)
+                      if v=='bos': t=t.replace('"args":[]','"args":[],"mainPack":"bos.pck"',1)
+                      b=t.replace('<head>','<head>'+JS.replace('@V',v),1).encode()
                       s.send_response(200); s.send_header('Content-Type','text/html'); s.send_header('Content-Length',str(len(b))); s.end_headers(); s.wfile.write(b)
                   else: super().do_GET()
           http.server.ThreadingHTTPServer(('127.0.0.1',8080),H).serve_forever()
           PY
-          python3 /tmp/sunucu.py & 
+          python3 /tmp/sunucu.py &
           ID=$(xcrun simctl list devices available | grep -E 'iPhone' | head -1 | grep -oE '[0-9A-F-]{36}')
           xcrun simctl list devices available | grep "$ID" | tee /tmp/out/log.txt
-          xcrun simctl boot $ID; xcrun simctl bootstatus $ID > /dev/null
-          sleep 10
-          for d in 1 2 3 4 5 6 7 8; do
-            xcrun simctl openurl $ID "http://localhost:8080/?perf"; echo "openurl $d: $?" | tee -a /tmp/out/log.txt
-            sleep 12; grep -q acildi /tmp/out/log.txt && break
+          xcrun simctl boot $ID
+          for v in iz bos; do echo "== MAC $v" >> /tmp/out/log.txt; open -a Safari "http://localhost:8080/?v=$v"; sleep 30; screencapture -x -t jpg /tmp/out/mac_$v.jpg; osascript -e 'quit app "Safari"' & sleep 3; done
+          pkill -x Safari
+          xcrun simctl bootstatus $ID > /dev/null
+          sleep 5
+          for v in bos iz sade oyun; do
+            echo "== IPHONE $v" >> /tmp/out/log.txt
+            for d in 1 2 3 4; do xcrun simctl openurl $ID "http://localhost:8080/?v=$v&perf"; sleep 15; tail -n +$(grep -n "== IPHONE $v" /tmp/out/log.txt | cut -d: -f1) /tmp/out/log.txt | grep -q "^$v .*acildi" && break; done
+            sleep 35; xcrun simctl io $ID screenshot --type=jpeg /tmp/out/ip_$v.jpg
+            xcrun simctl terminate $ID com.apple.mobilesafari; sleep 3
           done
-          for i in 1 2 3 4 5; do sleep 25; xcrun simctl io $ID screenshot --type=jpeg /tmp/out/e$i.jpg; done
-          xcrun simctl spawn $ID log show --last 3m --style compact --predicate 'process CONTAINS "WebContent" OR process CONTAINS "WebKit.GPU"' 2>/dev/null | grep -iE 'error|fail|crash|jetsam|memory' | head -60 > /tmp/out/sistem.txt || true
-          cat /tmp/out/log.txt
+          echo SON >> /tmp/out/log.txt; cat /tmp/out/log.txt
       - name: Sonucu sakla
         if: always()
         run: |
-          cd /tmp/out && git init -q -b deneme-${{ matrix.mac }} && git add -A
+          cd /tmp/out && git init -q -b iz-${{ matrix.mac }} && git add -A
           git -c user.name=test -c user.email=test@localhost commit -qm sonuc
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" deneme-${{ matrix.mac }}
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" iz-${{ matrix.mac }}
