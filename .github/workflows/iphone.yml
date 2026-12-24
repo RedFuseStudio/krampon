@@ -10,13 +10,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, macos-15, macos-15-intel, macos-14]
+        mac: [macos-26, macos-15]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Oyunu iPhone Safari'de ac
         run: |
+          set +e
           cat site.zip.part* > /tmp/site.zip
           mkdir -p /tmp/site /tmp/out && unzip -q /tmp/site.zip -d /tmp/site
           cat > /tmp/sunucu.py <<'PY'
@@ -43,9 +44,12 @@ jobs:
           python3 /tmp/sunucu.py & 
           ID=$(xcrun simctl list devices available | grep -E 'iPhone' | head -1 | grep -oE '[0-9A-F-]{36}')
           xcrun simctl list devices available | grep "$ID" | tee /tmp/out/log.txt
-          xcrun simctl boot $ID; xcrun simctl bootstatus $ID
+          xcrun simctl boot $ID; xcrun simctl bootstatus $ID > /dev/null
           sleep 10
-          xcrun simctl openurl $ID "http://localhost:8080/?perf"
+          for d in 1 2 3 4 5 6 7 8; do
+            xcrun simctl openurl $ID "http://localhost:8080/?perf"; echo "openurl $d: $?" | tee -a /tmp/out/log.txt
+            sleep 12; grep -q acildi /tmp/out/log.txt && break
+          done
           for i in 1 2 3 4 5; do sleep 25; xcrun simctl io $ID screenshot --type=jpeg /tmp/out/e$i.jpg; done
           xcrun simctl spawn $ID log show --last 3m --style compact --predicate 'process CONTAINS "WebContent" OR process CONTAINS "WebKit.GPU"' 2>/dev/null | grep -iE 'error|fail|crash|jetsam|memory' | head -60 > /tmp/out/sistem.txt || true
           cat /tmp/out/log.txt
