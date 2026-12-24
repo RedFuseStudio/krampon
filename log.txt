@@ -1,0 +1,454 @@
+    iPhone 17 Pro (E532DC3C-15C7-4959-93EC-4FB8FC0D4585) (Shutdown) 
+== MAC iz
+iz 10.2 acildi Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
+iz 15.2 durum kare=287 canvas=300x150 yukleme=true bilgi=- gl=0 ic=1024x622
+iz 20.2 durum kare=300 canvas=300x150 yukleme=true bilgi=- gl=0 ic=1024x622
+iz 25.2 durum kare=200 canvas=300x150 yukleme=true bilgi=KRAMPON yükleniyor  %0 gl=0 ic=1024x622
+iz 30.2 durum kare=300 canvas=300x150 yukleme=true bilgi=KRAMPON yükleniyor  %15 gl=0 ic=1024x622
+iz 35.2 durum kare=300 canvas=300x150 yukleme=true bilgi=KRAMPON yükleniyor  %62 gl=0 ic=1024x622
+iz 38.2 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+iz 43.7 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+iz 44.3 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+== MAC bos
+iz 73.6 durum kare=161 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  63 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 3.8 acildi Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
+iz 78.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  67 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 6.9 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+bos 8.3 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+bos 8.7 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+iz 84.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  73 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 13.8 durum kare=144 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  10 sn
+İlk açılış biraz sürebilir gl=8878 ic=1024x584
+bos 14.8 log: bos kare 60
+bos 16.2 log: bos kare 120
+bos 17.4 log: bos kare 180
+iz 90.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  79 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 18.5 log: bos kare 240
+bos 18.8 durum kare=255 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  15 sn
+İlk açılış biraz sürebilir gl=47638 ic=1024x584
+bos 19.5 log: bos kare 300
+bos 20.5 log: bos kare 360
+bos 21.6 log: bos kare 420
+bos 22.6 log: bos kare 480
+bos 23.6 log: bos kare 540
+bos 23.8 durum kare=299 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  20 sn
+İlk açılış biraz sürebilir gl=93086 ic=1024x584
+iz 96.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  85 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 24.6 log: bos kare 600
+bos 25.6 log: bos kare 660
+bos 26.6 log: bos kare 720
+bos 27.6 log: bos kare 780
+bos 28.6 log: bos kare 840
+bos 28.8 durum kare=300 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  25 sn
+İlk açılış biraz sürebilir gl=138686 ic=1024x584
+bos 29.6 log: bos kare 900
+iz 102.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  91 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 30.6 log: bos kare 960
+bos 31.6 log: bos kare 1020
+bos 32.6 log: bos kare 1080
+bos 33.6 log: bos kare 1140
+bos 33.9 durum kare=288 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  30 sn
+İlk açılış biraz sürebilir gl=182462 ic=1024x584
+bos 34.8 log: bos kare 1200
+iz 108.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  97 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 36.3 log: bos kare 1260
+bos 37.6 log: bos kare 1320
+bos 38.9 durum kare=234 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  35 sn
+İlk açılış biraz sürebilir gl=218030 ic=1024x584
+bos 38.9 log: bos kare 1380
+bos 40.1 log: bos kare 1440
+bos 41.1 log: bos kare 1500
+iz 114.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  103 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 43.0 log: bos kare 1560
+bos 43.9 durum kare=232 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  40 sn
+İlk açılış biraz sürebilir gl=253294 ic=1024x584
+bos 44.0 log: bos kare 1620
+bos 45.0 log: bos kare 1680
+bos 46.0 log: bos kare 1740
+bos 47.0 log: bos kare 1800
+bos 48.0 log: bos kare 1860
+iz 120.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  109 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 48.9 durum kare=300 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  45 sn
+İlk açılış biraz sürebilir gl=298894 ic=1024x584
+bos 49.0 log: bos kare 1920
+bos 50.0 log: bos kare 1980
+bos 51.0 log: bos kare 2040
+bos 52.0 log: bos kare 2100
+bos 53.0 log: bos kare 2160
+bos 53.9 durum kare=299 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  50 sn
+İlk açılış biraz sürebilir gl=344342 ic=1024x584
+bos 54.1 log: bos kare 2220
+iz 126.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  115 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 55.2 log: bos kare 2280
+bos 56.2 log: bos kare 2340
+bos 57.2 log: bos kare 2400
+bos 58.2 log: bos kare 2460
+bos 58.9 durum kare=289 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  55 sn
+İlk açılış biraz sürebilir gl=388270 ic=1024x584
+bos 59.2 log: bos kare 2520
+iz 132.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  121 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 60.2 log: bos kare 2580
+bos 61.2 log: bos kare 2640
+bos 62.3 log: bos kare 2700
+bos 63.3 log: bos kare 2760
+bos 63.9 durum kare=299 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  60 sn
+İlk açılış biraz sürebilir gl=433718 ic=1024x584
+bos 64.3 log: bos kare 2820
+bos 65.3 log: bos kare 2880
+iz 138.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  127 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 66.3 log: bos kare 2940
+bos 67.3 log: bos kare 3000
+bos 68.3 log: bos kare 3060
+bos 68.9 durum kare=300 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  65 sn
+İlk açılış biraz sürebilir gl=479318 ic=1024x584
+bos 69.3 log: bos kare 3120
+bos 70.3 log: bos kare 3180
+bos 71.3 log: bos kare 3240
+iz 144.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  133 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 72.3 log: bos kare 3300
+bos 73.4 log: bos kare 3360
+bos 73.9 durum kare=294 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  70 sn
+İlk açılış biraz sürebilir gl=524006 ic=1024x584
+bos 74.4 log: bos kare 3420
+bos 75.4 log: bos kare 3480
+bos 76.4 log: bos kare 3540
+bos 77.4 log: bos kare 3600
+iz 150.6 durum kare=0 canvas=1024x622 yukleme=false bilgi=KRAMPON hazırlanıyor…  139 sn
+İlk açılış biraz sürebilir gl=58069 ic=1024x622
+bos 78.8 log: bos kare 3660
+bos 78.9 durum kare=276 canvas=1024x584 yukleme=false bilgi=KRAMPON hazırlanıyor…  75 sn
+İlk açılış biraz sürebilir gl=565958 ic=1024x584
+bos 79.8 log: bos kare 3720
+bos 80.8 log: bos kare 3780
+bos 82.2 log: bos kare 3840
+== IPHONE oyun
+oyun 54.8 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+oyun 59.8 durum kare=67 canvas=300x150 yukleme=true bilgi=KRAMPON yükleniyor  %82 gl=0 ic=402x714
+oyun 61.3 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+oyun 67.7 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+oyun 68.3 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+oyun 90.9 log: 1: #version 300 es
+oyun 90.9 log: 3: #define USE_RADIANCE_MAP
+oyun 90.9 log: 5: #define APPLY_TONEMAPPING
+oyun 90.9 log: 4: #define BASE_PASS
+oyun 90.9 log: 2: #define DISABLE_REFLECTION_PROBE
+oyun 90.9 log: 6: #define MATERIAL_UNIFORMS_USED
+oyun 90.9 log: 8: #define FRAGMENT_CODE_USED
+oyun 90.9 log: 7: #define VERTEX_CODE_USED
+oyun 90.9 log: 9: 
+oyun 90.9 log: 10: #define MAX_GLOBAL_SHADER_UNIFORMS 256
+oyun 90.9 log: 11: 
+oyun 90.9 log: 12: #define MAX_LIGHT_DATA_STRUCTS 32
+oyun 90.9 log: 13: 
+oyun 90.9 log: 14: #define MAX_DIRECTIONAL_LIGHT_DATA_STRUCTS 8
+oyun 90.9 log: 16: #define MAX_FORWARD_LIGHTS 8u
+oyun 90.9 log: 15: 
+oyun 90.9 log: 17: 
+oyun 90.9 log: 18: #define MAX_ROUGHNESS_LOD 7.0
+oyun 90.9 log: 19: 
+oyun 90.9 log: 21: #define samplerExternalOES sampler2D
+oyun 90.9 log: 20: 
+oyun 90.9 log: 22: #ifdef USE_MULTIVIEW
+oyun 90.9 log: 23: #if defined(GL_OVR_multiview2)
+oyun 90.9 log: 24: #extension GL_OVR_multiview2 : require
+oyun 90.9 log: 25: #elif defined(GL_OVR_multiview)
+oyun 90.9 log: 26: #extension GL_OVR_multiview : require
+oyun 90.9 log: 27: #endif
+oyun 90.9 log: 28: layout(num_views=2) in;
+oyun 90.9 log: 29: #define ViewIndex gl_ViewID_OVR
+oyun 90.9 log: 30: #define MAX_VIEWS 2
+oyun 90.9 log: 31: #else
+oyun 90.9 log: 32: #define ViewIndex uint(0)
+oyun 90.9 log: 34: #endif
+oyun 90.9 log: 33: #define MAX_VIEWS 1
+oyun 90.9 log: 35: precision highp float;
+oyun 90.9 log: 36: precision highp int;
+oyun 90.9 log: 37: precision highp sampler2D;
+oyun 90.9 log: 38: precision highp samplerCube;
+oyun 90.9 log: 39: precision highp sampler2DArray;
+oyun 90.9 log: 40: precision highp sampler3D;
+oyun 90.9 log: 41: 
+oyun 90.9 log: 42: #define M_PI 3.14159265359
+oyun 90.9 log: 43: 
+oyun 90.9 log: 44: #define SHADER_IS_SRGB true
+oyun 90.9 log: 45: #define SHADER_SPACE_FAR -1.0
+oyun 90.9 log: 46: 
+oyun 90.9 log: 47: #ifdef USE_MULTIVIEW
+oyun 90.9 log: 48: #define OUTPUT_IS_MULTIVIEW true
+oyun 90.9 log: 49: #else
+oyun 90.9 log: 50: #define OUTPUT_IS_MULTIVIEW false
+oyun 90.9 log: 52: 
+oyun 90.9 log: 51: #endif
+oyun 90.9 log: 53: #if defined(RENDER_SHADOWS) || defined(RENDER_SHADOWS_LINEAR)
+oyun 90.9 log: 54: #define IN_SHADOW_PASS true
+oyun 90.9 log: 55: #else
+oyun 90.9 log: 56: #define IN_SHADOW_PASS false
+oyun 90.9 log: 57: #endif
+oyun 91.9 KAYIP son: texParameteri(3553,10240,9729) | texParameteri(3553,33084,0) | texParameteri(3553,33085,9) | texParameterf(3553,34046,4) | createProgram() | createShader(35633) | shaderSource(WebGLShader,""33886) | compileShader(WebGLShader) | getShaderParameter(WebGLShader,35713) | getShaderInfoLog(WebGLShader) | getShaderInfoLog(WebGLShader) | deleteShader(WebGLShader) | deleteProgram(WebGLProgram) | createProgram()
+oyun 91.9 ALERT WebGL context lost, please reload the page
+oyun 1.1 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+oyun 4.7 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+oyun 5.4 error: TypeError: null is not an object (evaluating 'gl.getContextAttributes().antialias') createOffscreenFramebuffer@http://localhost:8080/index.js:1:82064
+registerContext@http://localhost:8080/index.js:1:87931
+createContext@http://localhost:8080/index.js:1:81634
+_emscripten_webgl_do_create_context@http://localhost:8080/index.js:1:90821
+64097@wasm-function[64097]
+19253@wasm-function[19253]
+19278@wasm-function[19278]
+21580@wasm-function[21580]
+49328@wasm-function[49328]
+callMain@http://localhost:8080/i
+oyun 6.7 KAYIP son: getExtension("EXT_polygon_offset_clamp"24) | getExtension("EXT_clip_control"16) | getExtension("WEBGL_polygon_mode"18) | getExtension("ANGLE_instanced_arrays"22) | getExtension("OES_vertex_array_object"23) | getExtension("WEBGL_draw_buffers"18) | getExtension("WEBGL_draw_instanced_base_vertex_base_in"46) | getExtension("WEBGL_multi_draw_instanced_base_vertex_b"52) | getExtension("EXT_disjoint_timer_query_webgl2"31) | getExtension("EXT_disjoint_timer_query"24) | getSupportedExtensions() | createFramebuffer() | bindFramebuffer(36160,null) | getContextAttributes()
+oyun 6.7 ALERT WebGL context lost, please reload the page
+oyun 6.7 durum kare=45 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+oyun 15.2 durum kare=1 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+oyun 20.2 durum kare=176 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+oyun 25.2 durum kare=295 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+oyun 30.2 durum kare=300 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+oyun 35.2 durum kare=300 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=15 ic=402x714
+== IPHONE bos
+bos 0.3 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+bos 2.9 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+bos 3.6 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+bos 4.2 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+bos 7.8 error: WARNING: Image format RGBAFloat not supported by hardware, converting to RGBAHalf.
+bos 7.8 error:    at: _get_gl_image_and_format (drivers/gles3/storage/texture_storage.cpp:734)
+bos 7.8 error: WARNING: Image format RGBAFloat not supported by hardware, converting to RGBAHalf.
+bos 7.8 error:    at: _get_gl_image_and_format (drivers/gles3/storage/texture_storage.cpp:734)
+bos 7.8 error: WARNING: Image format RGBAFloat not supported by hardware, converting to RGBAHalf.
+bos 7.8 error:    at: _get_gl_image_and_format (drivers/gles3/storage/texture_storage.cpp:734)
+bos 7.8 error: WARNING: Image format RGBAFloat not supported by hardware, converting to RGBAHalf.
+bos 7.8 error:    at: _get_gl_image_and_format (drivers/gles3/storage/texture_storage.cpp:734)
+bos 8.3 durum kare=52 canvas=1206x2142 yukleme=false bilgi=KRAMPON hazırlanıyor…  8 sn
+İlk açılış biraz sürebilir gl=8872 ic=402x714
+bos 8.6 KAYIP son: enable(3042) | blendFunc(1,0) | useProgram(WebGLProgram) | uniform4f(WebGLUniformLocation,0,1,1,-1) | bindVertexArray(WebGLVertexArrayObject) | drawArrays(4,0,6) | bindVertexArray(null) | bindTexture(3553,null) | getParameter(3089) | getParameter(36006) | bindFramebuffer(36008,WebGLFramebuffer) | bindFramebuffer(36009,null) | blitFramebuffer(0,0,1206,2142,0,0,1206,2142,16384,9728) | bindFramebuffer(36160,null)
+bos 8.6 ALERT WebGL context lost, please reload the page
+bos 11.3 log: bos kare 60
+bos 12.4 log: bos kare 120
+bos 13.3 durum kare=157 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=32732 ic=402x714
+bos 13.7 log: bos kare 180
+bos 15.0 log: bos kare 240
+bos 16.3 log: bos kare 300
+bos 17.6 log: bos kare 360
+bos 18.3 durum kare=232 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=67996 ic=402x714
+bos 19.0 log: bos kare 420
+bos 20.0 log: bos kare 480
+bos 21.1 log: bos kare 540
+bos 22.2 log: bos kare 600
+bos 23.2 log: bos kare 660
+bos 23.3 durum kare=273 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=109492 ic=402x714
+bos 24.3 log: bos kare 720
+bos 25.3 log: bos kare 780
+bos 26.3 log: bos kare 840
+bos 27.3 log: bos kare 900
+bos 28.4 durum kare=296 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=154484 ic=402x714
+bos 28.3 log: bos kare 960
+bos 29.3 log: bos kare 1020
+bos 30.4 log: bos kare 1080
+bos 31.4 log: bos kare 1140
+bos 32.4 log: bos kare 1200
+bos 33.4 durum kare=292 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=198868 ic=402x714
+bos 33.6 log: bos kare 1260
+bos 34.7 log: bos kare 1320
+bos 35.7 log: bos kare 1380
+bos 36.7 log: bos kare 1440
+bos 37.7 log: bos kare 1500
+bos 38.4 durum kare=284 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=242036 ic=402x714
+bos 38.8 log: bos kare 1560
+bos 39.8 log: bos kare 1620
+bos 40.8 log: bos kare 1680
+bos 41.9 log: bos kare 1740
+bos 44.2 log: bos kare 1860
+bos 45.2 log: bos kare 1920
+bos 42.9 log: bos kare 1800
+bos 43.4 durum kare=280 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=284596 ic=402x714
+bos 46.3 log: bos kare 1980
+bos 47.4 log: bos kare 2040
+bos 48.4 durum kare=279 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=327004 ic=402x714
+bos 48.5 log: bos kare 2100
+bos 49.5 log: bos kare 2160
+bos 50.5 log: bos kare 2220
+bos 51.6 log: bos kare 2280
+bos 52.7 log: bos kare 2340
+bos 53.4 durum kare=275 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=368804 ic=402x714
+bos 53.9 log: bos kare 2400
+bos 55.1 log: bos kare 2460
+bos 56.4 log: bos kare 2520
+bos 57.6 log: bos kare 2580
+bos 58.4 durum kare=254 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=407412 ic=402x714
+bos 58.7 log: bos kare 2640
+bos 59.7 log: bos kare 2700
+bos 60.8 log: bos kare 2760
+bos 61.8 log: bos kare 2820
+bos 62.8 log: bos kare 2880
+bos 63.4 durum kare=289 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=451340 ic=402x714
+bos 63.9 log: bos kare 2940
+bos 65.2 log: bos kare 3000
+bos 66.6 log: bos kare 3060
+bos 68.2 log: bos kare 3120
+bos 68.4 durum kare=211 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=483412 ic=402x714
+bos 69.5 log: bos kare 3180
+bos 71.9 log: bos kare 3300
+bos 70.8 log: bos kare 3240
+bos 72.9 log: bos kare 3360
+bos 73.4 durum kare=267 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=523996 ic=402x714
+bos 75.2 log: bos kare 3480
+bos 76.3 log: bos kare 3540
+bos 73.9 log: bos kare 3420
+bos 77.4 log: bos kare 3600
+bos 78.4 durum kare=258 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=563212 ic=402x714
+bos 78.6 log: bos kare 3660
+bos 79.8 log: bos kare 3720
+bos 80.8 log: bos kare 3780
+bos 81.9 log: bos kare 3840
+bos 85.1 log: bos kare 4020
+bos 82.9 log: bos kare 3900
+bos 84.0 log: bos kare 3960
+bos 83.4 durum kare=278 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=605468 ic=402x714
+bos 88.4 durum kare=117 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=623252 ic=402x714
+bos 90.6 KAYIP son: enable(3042) | blendFunc(1,0) | useProgram(WebGLProgram) | uniform4f(WebGLUniformLocation,0,1,1,-1) | bindVertexArray(WebGLVertexArrayObject) | drawArrays(4,0,6) | bindVertexArray(null) | bindTexture(3553,null) | getParameter(3089) | getParameter(36006) | bindFramebuffer(36008,WebGLFramebuffer) | bindFramebuffer(36009,null) | blitFramebuffer(0,0,1206,2142,0,0,1206,2142,16384,9728) | bindFramebuffer(36160,null)
+bos 90.6 ALERT WebGL context lost, please reload the page
+bos 96.0 durum kare=2 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=623556 ic=402x714
+bos 106.3 durum kare=0 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=623556 ic=402x714
+bos 107.1 log: bos kare 4080
+bos 108.2 log: bos kare 4140
+bos 109.2 log: bos kare 4200
+bos 110.2 log: bos kare 4260
+bos 111.2 log: bos kare 4320
+bos 111.3 durum kare=277 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=665656 ic=402x714
+bos 112.3 log: bos kare 4380
+bos 113.3 log: bos kare 4440
+bos 114.4 log: bos kare 4500
+bos 115.4 log: bos kare 4560
+bos 116.3 durum kare=291 canvas=1206x2142 yukleme=false bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=709888 ic=402x714
+bos 116.4 log: bos kare 4620
+== IPHONE iz
+iz 0.2 acildi Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+iz 11.1 durum kare=1 canvas=300x150 yukleme=true bilgi=- gl=0 ic=402x776
+iz 13.3 log: Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+iz 14.0 log: OpenGL API OpenGL ES 3.0 (WebGL 2.0) - Compatibility - Using Device: WebKit - WebKit WebGL
+iz 14.5 log: Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.
+iz 20.2 GLHATA 1285 #10520 drawElements(4,1140,5123,0)
+iz 20.2 GLHATA 1285 #10679 drawElementsInstanced(4,288,5123,0,71)
+iz 20.2 GLHATA 1285 #10552 drawElements(4,10056,5123,0)
+iz 30.8 COKUS #10716 disableVertexAttribArray(9) | disableVertexAttribArray(10) | disableVertexAttribArray(11) | bindVertexArray(null) | bindBuffer(34962,null) | bindVertexArray(WebGLVertexArrayObject) | bindBuffer(34963,WebGLBuffer) | useProgram(WebGLProgram) | uniformMatrix4fv(WebGLUniformLocation,false,Float32Array33619968,2824396,16) | uniform3fv(WebGLUniformLocation,Float32Array33619968,2824396,3) | uniform3fv(WebGLUniformLocation,Float32Array33619968,2824396,3) | uniform4fv(WebGLUniformLocation,Float32Array33619968,2824396,4) | uniform1ui(WebGLUniformLocation,0) | drawElements(4,1200,5123,0)
+iz 30.8 error: TypeError: null is not an object (evaluating 'program.name=id') _emscripten_glCreateProgram@http://localhost:8080/index.js:1:101186
+1169@wasm-function[1169]
+1189@wasm-function[1189]
+67272@wasm-function[67272]
+18637@wasm-function[18637]
+43499@wasm-function[43499]
+9318@wasm-function[9318]
+19197@wasm-function[19197]
+18720@wasm-function[18720]
+44334@wasm-function[44334]
+18794@wasm-function[18794]
+21621@wasm-function[21621]
+21580@wasm-function[21580]
+49328@wasm-function[49328]
+callMain@http://localho
+iz 30.9 ALERT WebGL context lost, please reload the page
+iz 30.9 KAYIP son: disableVertexAttribArray(10) | disableVertexAttribArray(11) | bindVertexArray(null) | bindBuffer(34962,null) | bindBuffer(34963,WebGLBuffer) | bindBufferBase(35345,3,WebGLBuffer) | activeTexture(33984) | bindTexture(3553,WebGLTexture) | texParameteri(3553,10241,9987) | texParameteri(3553,10240,9729) | texParameteri(3553,33084,0) | texParameteri(3553,33085,9) | texParameterf(3553,34046,4) | createProgram()
+iz 31.6 error: ERROR: FATAL: Index p_index = 2 is out of bounds (count = 1).
+iz 31.6 HATA RuntimeError: Unreachable code should not be executed (evaluating 'func()')
+iz 31.6 error:    at: operator[] (./core/templates/local_vector.h:206)
+iz 31.6 durum kare=18 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=11242 ic=402x714
+iz 46.6 durum kare=0 canvas=810x1440 yukleme=true bilgi=Oyun açılamadı.
+Bu ekranın fotoğrafını gönder:
+
+WebGL contex gl=11242 ic=402x714
+SON
