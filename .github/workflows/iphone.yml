@@ -7,7 +7,11 @@ permissions:
   contents: write
 jobs:
   dene:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-15, macos-15-intel, macos-14]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +52,6 @@ jobs:
       - name: Sonucu sakla
         if: always()
         run: |
-          cd /tmp/out && git init -q -b deneme && git add -A
+          cd /tmp/out && git init -q -b deneme-${{ matrix.mac }} && git add -A
           git -c user.name=test -c user.email=test@localhost commit -qm sonuc
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" deneme
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" deneme-${{ matrix.mac }}
